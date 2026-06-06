@@ -1,0 +1,3 @@
+swap: swaps layers so index 0 --> 1 --> 2 --> 3 --> 0, f indicates face, l indicates layer indexes "(0,0)-(1,0)-(2,0)"
+rot: rotates layers, t indicates turn -1 is anticlockwise, 2 is double turn, 1 is clockwise
+:: seoperates arguments, ""seperates layers so they can be easily processed
